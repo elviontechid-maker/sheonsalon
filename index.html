@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She_On Salon — Be More Beautiful Ever After ✨</title>
+  <meta name="description" content="She_On Salon — Hair Treatment, Coloring, Styling & Beauty Studio di Jl. Kolonel Masturi KM.3 No.91." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            ivory: '#FAF6F0',
+            cream: '#F3ECE1',
+            sand: '#E8DEC8',
+            espresso: '#1D1612',
+            cocoa: '#2C221C',
+            bronze: '#9C6834',
+            copper: '#7D4E22',
+            gold: '#D6AC6E',
+            muted: '#6E6157'
+          },
+          animation: {
+            'marquee': 'marquee 32s linear infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF6F0;
+      color: #1D1612;
+      overflow-x: hidden;
+    }
+
+    .marble-bg {
+      background-color: #FAF6F0;
+      background-image: 
+        radial-gradient(circle at 10% 15%, rgba(214, 172, 110, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 90% 10%, rgba(156, 104, 52, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 80% 85%, rgba(232, 222, 200, 0.85) 0%, transparent 55%);
+    }
+
+    .arch-window {
+      border-radius: 260px 260px 24px 24px;
+    }
+
+    .btn-luxury {
+      background: linear-gradient(135deg, #A8733E 0%, #865528 50%, #B8844E 100%);
+      background-size: 200% auto;
+      transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-luxury:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -8px rgba(134, 85, 40, 0.45);
+    }
+
+    /* Logo Emblem Fallback matching She_On Salon brand */
+    .sheon-emblem {
+      background: radial-gradient(circle at 25% 75%, #E7C2A8 0%, #9A6332 45%, #5E3411 100%);
+      box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.85), 0 8px 20px rgba(94, 52, 17, 0.22);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    ::-webkit-scrollbar { width: 7px; }
+    ::-webkit-scrollbar-track { background: #FAF6F0; }
+    ::-webkit-scrollbar-thumb { background: #C7A67B; border-radius: 99px; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-bronze selection:text-white">
+
+  <!-- Floating Glass Header -->
+  <header class="fixed top-4 inset-x-0 z-40 px-4">
+    <div class="max-w-6xl mx-auto bg-ivory/85 backdrop-blur-xl border border-bronze/20 rounded-full px-4 sm:px-7 h-16 flex items-center justify-between shadow-[0_10px_35px_rgba(29,22,18,0.06)]">
+      
+      <!-- Brand Logo (Uses logo.png if present, seamless She_On emblem fallback) -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-full overflow-hidden sheon-emblem flex items-center justify-center shrink-0 border border-gold/50 group-hover:scale-105 transition">
+          <img src="logo.png" alt="She_On Salon Logo" class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden flex-col items-center justify-center text-white leading-none select-none">
+            <span class="font-serif italic font-bold text-[11px] tracking-tight drop-shadow">She_On</span>
+            <span class="text-[6px] tracking-[0.2em] uppercase opacity-90 mt-0.5">SALON</span>
+          </div>
+        </div>
+        <div class="leading-none">
+          <span class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-espresso">SHE_ON</span>
+          <span class="block text-[9px] uppercase tracking-[0.32em] text-bronze font-semibold mt-0.5">Salon Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-7 text-[11px] uppercase tracking-[0.18em] font-semibold text-muted">
+        <a href="#signature" class="hover:text-espresso transition">Signature</a>
+        <a href="#konsultasi" class="hover:text-espresso transition">Hair Quiz</a>
+        <a href="#pricelist" class="hover:text-espresso transition">Price List</a>
+        <a href="#reservasi" class="hover:text-espresso transition">Appointment</a>
+        <a href="#lokasi" class="hover:text-espresso transition">Visit Us</a>
+      </nav>
+
+      <!-- Actions: Live Status + Treatment Bag Drawer Trigger + Book CTA -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <div id="live-status-pill" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-cream text-espresso border border-bronze/20">
+          <span id="status-dot" class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span id="status-text">Checking...</span>
+        </div>
+
+        <button onclick="toggleDrawer(true)" aria-label="Buka Treatment Bag"
+          class="relative w-10 h-10 rounded-full bg-cream hover:bg-sand border border-bronze/25 flex items-center justify-center text-espresso transition">
+          <span class="text-base">🛍️</span>
+          <span id="nav-bag-count" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-espresso text-gold text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <a href="#reservasi" class="px-4 sm:px-5 py-2.5 rounded-full btn-luxury text-white text-xs font-semibold tracking-wide">
+          Book Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (Inspired by Arch Mirror & Luxury Salon Editorial) -->
+  <section class="marble-bg pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+      
+      <!-- Left Editorial Typography -->
+      <div class="lg:col-span-7 text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-espresso text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-6 shadow-sm">
+          <span>✨ Jl. Kolonel Masturi KM.3 No.91</span>
+        </div>
+
+        <h1 class="font-serif text-5xl sm:text-7xl xl:text-[5.3rem] font-bold text-espresso leading-[0.98] tracking-tight">
+          Be More <br />
+          <span class="italic font-normal text-bronze">Beautiful</span> <br />
+          Ever After ✨
+        </h1>
+
+        <p class="mt-6 text-muted text-sm sm:text-base max-w-lg leading-relaxed">
+          Studio perawatan rambut & kecantikan dengan sentuhan personal. Mulai dari <strong>Keratin, Bonding, Balayage, Colour Fashion</strong> hingga <strong>Facial & Eyelash</strong> dalam suasana hangat dan nyaman.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3.5">
+          <a href="#pricelist" class="px-7 py-4 rounded-full btn-luxury text-white text-xs sm:text-sm font-semibold tracking-wider uppercase">
+            Lihat Price List
+          </a>
+          <a href="#konsultasi" class="px-7 py-4 rounded-full bg-white/80 hover:bg-white border border-bronze/30 text-espresso text-xs sm:text-sm font-semibold tracking-wider uppercase transition">
+            ✨ Rekomendasi Treatment
+          </a>
+        </div>
+
+        <!-- Editorial Pillars -->
+        <div class="mt-12 pt-7 border-t border-bronze/20 grid grid-cols-3 gap-4 max-w-lg">
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-espresso">09–18</p>
+            <p class="text-[11px] uppercase tracking-wider text-muted mt-0.5">WIB (Minggu–Jumat)</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-bronze">30K–350K</p>
+            <p class="text-[11px] uppercase tracking-wider text-muted mt-0.5">Harga Transparan</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-rose-800">Sabtu</p>
+            <p class="text-[11px] uppercase tracking-wider text-rose-800 font-semibold mt-0.5">Studio Tutup</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Arch Mirror Salon Visual Composition -->
+      <div class="lg:col-span-5 relative flex justify-center">
+        <div class="relative w-full max-w-sm">
+          <!-- Outer Decorative Corner Diamonds -->
+          <div class="hidden sm:block absolute -inset-4 border border-bronze/25 rounded-[280px_280px_32px_32px] pointer-events-none"></div>
+
+          <!-- Arch Frame -->
+          <div class="arch-window bg-gradient-to-b from-sand via-[#DFCBB0] to-bronze/40 p-2.5 border border-bronze/35 shadow-2xl">
+            <div class="arch-window overflow-hidden bg-espresso aspect-[4/5] relative flex flex-col justify-between p-7 text-ivory">
+              <!-- Ambient Warm Salon Lighting -->
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(214,172,110,0.28),transparent_65%)]"></div>
+              
+              <!-- Inner Arch Mirror Lines -->
+              <div class="absolute inset-5 border border-gold/25 rounded-[220px_220px_16px_16px] pointer-events-none"></div>
+
+              <div class="relative z-10 flex justify-center pt-2">
+                <!-- Center Emblem in Arch -->
+                <div class="w-16 h-16 rounded-full overflow-hidden sheon-emblem flex items-center justify-center border-2 border-gold/70 shadow-lg">
+                  <img src="logo.png" alt="She_On Salon" class="w-full h-full object-cover"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                  <div class="hidden flex-col items-center justify-center text-white leading-none">
+                    <span class="font-serif italic font-bold text-sm">She_On</span>
+                    <span class="text-[7px] tracking-[0.22em] uppercase mt-0.5">SALON</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="relative z-10 my-auto text-center px-2">
+                <p class="font-serif italic text-gold text-xl sm:text-2xl">Signature Studio</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight text-white mt-1">
+                  Silky Hair & <br/> Radiant Glow
+                </h2>
+                <div class="w-10 h-[1px] bg-gold/60 mx-auto my-4"></div>
+                <p class="text-xs text-ivory/80 leading-relaxed">
+                  Keratin • Bonding • Balayage • Peek A Boo • Facial • Eyelash
+                </p>
+              </div>
+
+              <div class="relative z-10 flex items-center justify-between pt-3 border-t border-white/15 text-[11px]">
+                <span class="text-ivory/75">KM.3 No.91</span>
+                <span class="font-semibold text-gold">0818-0947-1782</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Best Seller Card (Matches Reference Aesthetic) -->
+          <div class="animate-float absolute -left-3 sm:-left-9 bottom-12 bg-white/95 backdrop-blur-md border border-bronze/25 rounded-2xl p-3.5 shadow-xl max-w-[205px]">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-bronze to-copper text-white flex items-center justify-center font-serif italic font-bold text-lg shrink-0">
+                ✨
+              </div>
+              <div>
+                <p class="text-[10px] uppercase tracking-wider text-muted font-bold">Best Seller</p>
+                <p class="text-xs font-bold text-espresso leading-snug">Keratin & Balayage</p>
+                <p class="text-xs font-serif font-bold text-bronze mt-0.5">Rp 175.000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Running Marquee Ribbon -->
+  <div class="bg-espresso text-gold py-3.5 border-y border-gold/25 overflow-hidden select-none">
+    <div class="flex whitespace-nowrap animate-marquee">
+      <div class="flex items-center gap-8 mx-4 text-xs sm:text-sm font-serif italic tracking-widest uppercase">
+        <span>✨ Be More Beautiful Ever After</span>
+        <span>•</span>
+        <span>Bonding & Keratin 175K</span>
+        <span>•</span>
+        <span>Balayage & Peek A Boo 175K</span>
+        <span>•</span>
+        <span>Colour Fashion 350K</span>
+        <span>•</span>
+        <span>Creambath 60K</span>
+        <span>•</span>
+        <span>Facial 65K</span>
+        <span>•</span>
+        <span>Eyelash 75K</span>
+        <span>•</span>
+      </div>
+      <div class="flex items-center gap-8 mx-4 text-xs sm:text-sm font-serif italic tracking-widest uppercase" aria-hidden="true">
+        <span>✨ Be More Beautiful Ever After</span>
+        <span>•</span>
+        <span>Bonding & Keratin 175K</span>
+        <span>•</span>
+        <span>Balayage & Peek A Boo 175K</span>
+        <span>•</span>
+        <span>Colour Fashion 350K</span>
+        <span>•</span>
+        <span>Creambath 60K</span>
+        <span>•</span>
+        <span>Facial 65K</span>
+        <span>•</span>
+        <span>Eyelash 75K</span>
+        <span>•</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dark Luxury Signature Experiences -->
+  <section id="signature" class="bg-espresso text-ivory py-20 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+        <div>
+          <span class="text-xs uppercase tracking-[0.28em] text-gold font-semibold">Curated Menu</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-bold text-white mt-2">Signature Experiences</h2>
+        </div>
+        <p class="text-sm text-ivory/70 max-w-md">
+          Perawatan unggulan yang paling banyak dipilih klien She_On Salon untuk transformasi rambut sehat dan tampilan menawan.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="reveal group rounded-3xl bg-cocoa/95 border border-gold/20 p-7 hover:border-gold/60 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="font-serif italic text-3xl text-gold">01</span>
+              <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-gold/15 text-gold font-semibold">Smooth & Shine</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white group-hover:text-gold transition">Keratin & Bonding</h3>
+            <p class="text-xs sm:text-sm text-ivory/70 mt-3 leading-relaxed">
+              Mengatasi rambut kusut, mengembang, dan kering agar kembali lurus lembut, mudah diatur, serta tampak sehat berkilau.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-ivory/50 block">Mulai dari</span>
+              <span class="font-serif text-2xl font-bold text-gold">Rp 175.000</span>
+            </div>
+            <button onclick="addAndNotify(2)" class="px-4 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-espresso text-xs font-semibold transition">
+              + Keratin
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="reveal group rounded-3xl bg-gradient-to-b from-[#3A2A21] to-cocoa border-2 border-gold/50 p-7 shadow-2xl relative flex flex-col justify-between">
+          <div class="absolute -top-3 right-6 bg-gold text-espresso text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+            Most Wanted
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="font-serif italic text-3xl text-gold">02</span>
+              <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-gold/15 text-gold font-semibold">Dimensional Color</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white group-hover:text-gold transition">Balayage & Fashion Color</h3>
+            <p class="text-xs sm:text-sm text-ivory/75 mt-3 leading-relaxed">
+              Pewarnaan berdimensi natural hingga gaya kekinian seperti <em>Peek A Boo</em>, <em>Highlight</em>, dan <em>Colour Fashion</em> yang disesuaikan dengan warna kulit.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-white/15 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-ivory/50 block">Mulai dari</span>
+              <span class="font-serif text-2xl font-bold text-gold">Rp 150.000</span>
+            </div>
+            <button onclick="addAndNotify(7)" class="px-4 py-2 rounded-full bg-gold text-espresso hover:bg-white text-xs font-bold transition">
+              + Balayage
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="reveal group rounded-3xl bg-cocoa/95 border border-gold/20 p-7 hover:border-gold/60 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="font-serif italic text-3xl text-gold">03</span>
+              <span class="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest bg-gold/15 text-gold font-semibold">Total Glow</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white group-hover:text-gold transition">Facial, Totok & Eyelash</h3>
+            <p class="text-xs sm:text-sm text-ivory/70 mt-3 leading-relaxed">
+              Perawatan wajah menyegarkan, akupresur totok wajah, dan pemasangan eyelash lentik natural untuk hasil akhir paripurna.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-ivory/50 block">Mulai dari</span>
+              <span class="font-serif text-2xl font-bold text-gold">Rp 50.000</span>
+            </div>
+            <button onclick="addAndNotify(16)" class="px-4 py-2 rounded-full bg-white/10 hover:bg-gold hover:text-espresso text-xs font-semibold transition">
+              + Facial
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Smart Hair & Beauty Consultation Quiz -->
+  <section id="konsultasi" class="marble-bg py-20 px-4 sm:px-6 border-b border-bronze/20">
+    <div class="max-w-4xl mx-auto reveal">
+      <div class="bg-white/90 backdrop-blur-md rounded-[2.2rem] border border-bronze/25 p-6 sm:p-10 shadow-[0_20px_50px_rgba(29,22,18,0.06)]">
+        <div class="text-center max-w-lg mx-auto mb-8">
+          <span class="text-xs font-bold uppercase tracking-[0.28em] text-bronze">Personal Stylist Assistant</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso mt-1">Bingung Pilih Treatment?</h2>
+          <p class="text-xs sm:text-sm text-muted mt-2">
+            Pilih kebutuhan utamamu di bawah ini, sistem kami akan merekomendasikan kombinasi perawatan & estimasi durasi yang paling pas.
+          </p>
+        </div>
+
+        <!-- Goal Selector Pills -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6" id="quiz-options">
+          <button type="button" onclick="selectGoal('smooth')" data-goal="smooth"
+            class="goal-btn text-left p-4 rounded-2xl border border-bronze/25 bg-ivory/70 hover:border-bronze transition">
+            <span class="text-xl block mb-1.5">✨</span>
+            <p class="font-bold text-xs sm:text-sm text-espresso">Rambut Lurus & Halus</p>
+            <p class="text-[11px] text-muted mt-0.5">Atasi kusut & mengembang</p>
+          </button>
+
+          <button type="button" onclick="selectGoal('color')" data-goal="color"
+            class="goal-btn text-left p-4 rounded-2xl border border-bronze/25 bg-ivory/70 hover:border-bronze transition">
+            <span class="text-xl block mb-1.5">🎨</span>
+            <p class="font-bold text-xs sm:text-sm text-espresso">Ganti Warna Trendy</p>
+            <p class="text-[11px] text-muted mt-0.5">Balayage, Peek A Boo, Fashion</p>
+          </button>
+
+          <button type="button" onclick="selectGoal('refresh')" data-goal="refresh"
+            class="goal-btn text-left p-4 rounded-2xl border border-bronze/25 bg-ivory/70 hover:border-bronze transition">
+            <span class="text-xl block mb-1.5">🌿</span>
+            <p class="font-bold text-xs sm:text-sm text-espresso">Me-Time & Relaksasi</p>
+            <p class="text-[11px] text-muted mt-0.5">Creambath, Hairmask, Totok</p>
+          </button>
+
+          <button type="button" onclick="selectGoal('glowup')" data-goal="glowup"
+            class="goal-btn text-left p-4 rounded-2xl border border-bronze/25 bg-ivory/70 hover:border-bronze transition">
+            <span class="text-xl block mb-1.5">👑</span>
+            <p class="font-bold text-xs sm:text-sm text-espresso">Event / Acara Spesial</p>
+            <p class="text-[11px] text-muted mt-0.5">Styling cepat + Eyelash</p>
+          </button>
+        </div>
+
+        <!-- Recommendation Result Box -->
+        <div id="quiz-result" class="hidden rounded-2xl bg-espresso text-ivory p-6 border border-gold/35 flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
+          <div>
+            <span class="text-[10px] uppercase tracking-[0.25em] text-gold font-bold">Rekomendasi Stylist She_On</span>
+            <h3 id="quiz-title" class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Paket Silky Keratin</h3>
+            <p id="quiz-desc" class="text-xs sm:text-sm text-ivory/75 mt-1 max-w-xl"></p>
+            <div class="flex flex-wrap items-center gap-4 mt-3 text-xs">
+              <span class="text-gold font-bold" id="quiz-price">Estimasi: Rp 225.000</span>
+              <span class="text-ivory/60">•</span>
+              <span class="text-ivory/80" id="quiz-duration">⏱ Estimasi Durasi: ± 2.5 Jam</span>
+            </div>
+          </div>
+          <button type="button" id="quiz-apply-btn" class="w-full md:w-auto shrink-0 px-6 py-3.5 rounded-full btn-luxury text-white text-xs font-semibold uppercase tracking-wider">
+            Masukkan ke Booking →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Boutique Menu Price List (With Duration & Smart Bundling) -->
+  <section id="pricelist" class="marble-bg py-20 px-4 sm:px-6 border-b border-bronze/20">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-xl mx-auto mb-10 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.28em] text-bronze">Official Menu</span>
+        <h2 class="font-serif text-4xl sm:text-6xl font-bold text-espresso mt-1">Service & Price List</h2>
+        <p class="text-xs sm:text-sm text-muted mt-3">
+          Klik layanan untuk menambahkannya ke <strong>Treatment Bag</strong>. Sistem otomatis menghitung total biaya dan estimasi durasi pengerjaan.
+        </p>
+      </div>
+
+      <!-- Filter & Search -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-8 reveal">
+        <div id="category-tabs" class="flex flex-wrap items-center justify-center gap-2">
+          <button data-cat="all" class="tab-btn px-4 py-2 rounded-full text-xs font-semibold bg-espresso text-gold transition">
+            Semua (18)
+          </button>
+          <button data-cat="treatment" class="tab-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 text-espresso border border-bronze/25 hover:border-bronze transition">
+            Hair Treatment
+          </button>
+          <button data-cat="coloring" class="tab-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 text-espresso border border-bronze/25 hover:border-bronze transition">
+            Hair Coloring
+          </button>
+          <button data-cat="styling" class="tab-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 text-espresso border border-bronze/25 hover:border-bronze transition">
+            Cut & Styling
+          </button>
+          <button data-cat="beauty" class="tab-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 text-espresso border border-bronze/25 hover:border-bronze transition">
+            Face & Beauty
+          </button>
+        </div>
+
+        <input type="text" id="service-search" placeholder="Cari layanan (misal: Balayage)..."
+          class="w-full sm:w-60 px-4 py-2 rounded-full bg-white/95 border border-bronze/25 text-xs focus:outline-none focus:border-bronze" />
+      </div>
+
+      <!-- Menu Card -->
+      <div class="bg-white/85 backdrop-blur-md rounded-[2rem] border border-bronze/25 p-6 sm:p-10 shadow-[0_20px_50px_rgba(29,22,18,0.05)] reveal">
+        <div id="services-list" class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-2">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment & Live Salon Pass Section -->
+  <section id="reservasi" class="py-20 px-4 sm:px-6 bg-cream/65">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <!-- Left: Interactive Form -->
+      <div class="lg:col-span-7 bg-white rounded-[2rem] border border-bronze/25 p-6 sm:p-9 shadow-sm reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-bronze">Online Appointment</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-1">Reservasi Jadwal</h2>
+        <p class="text-xs text-muted mt-1 mb-6">
+          Buka Minggu – Jumat pukul <strong>09.00 – 18.00 WIB</strong> (<span class="text-rose-700 font-semibold">Sabtu Tutup</span>).
+        </p>
+
+        <form id="booking-form" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-espresso mb-1.5">Nama Lengkap *</label>
+              <input type="text" id="cust-name" required placeholder="Contoh: Clarissa"
+                class="w-full px-4 py-3 rounded-xl bg-ivory border border-bronze/25 text-sm focus:outline-none focus:border-bronze" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-espresso mb-1.5">Nomor WhatsApp *</label>
+              <input type="tel" id="cust-phone" required placeholder="08xxxxxxxxxx"
+                class="w-full px-4 py-3 rounded-xl bg-ivory border border-bronze/25 text-sm focus:outline-none focus:border-bronze" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1.5">Tanggal Kedatangan *</label>
+            <input type="date" id="booking-date" required
+              class="w-full px-4 py-3 rounded-xl bg-ivory border border-bronze/25 text-sm focus:outline-none focus:border-bronze" />
+            <p id="saturday-warning" class="hidden text-xs text-rose-700 font-semibold mt-2 bg-rose-50 px-3.5 py-2.5 rounded-xl border border-rose-200">
+              ⚠️ Mohon maaf, She_On Salon tutup setiap hari Sabtu. Silakan pilih hari Minggu sampai Jumat.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label class="block text-xs font-semibold text-espresso">Pilih Jam Kedatangan (WIB) *</label>
+              <span id="time-advice" class="text-[11px] text-bronze font-medium"></span>
+            </div>
+            <div id="time-slots" class="grid grid-cols-3 sm:grid-cols-5 gap-2">
+              <!-- Rendered by JS -->
+            </div>
+            <input type="hidden" id="booking-time" value="10:00" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1.5">Catatan Tambahan (Opsional)</label>
+            <input type="text" id="booking-notes" placeholder="Contoh: Panjang rambut sepunggung / konsultasi warna"
+              class="w-full px-4 py-3 rounded-xl bg-ivory border border-bronze/25 text-sm focus:outline-none focus:border-bronze" />
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-full btn-luxury text-white font-semibold text-xs sm:text-sm uppercase tracking-wider shadow-lg">
+            Kirim Reservasi ke WhatsApp →
+          </button>
+        </form>
+      </div>
+
+      <!-- Right: Live VIP Salon Pass -->
+      <div class="lg:col-span-5 bg-espresso text-ivory rounded-[2rem] p-6 sm:p-8 border border-gold/35 shadow-xl reveal sticky top-24">
+        <div class="flex items-center justify-between pb-4 border-b border-dashed border-gold/30">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full overflow-hidden sheon-emblem flex items-center justify-center border border-gold/60 shrink-0">
+              <img src="logo.png" alt="She_On" class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span class="hidden font-serif italic font-bold text-[10px] text-white">She_On</span>
+            </div>
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.28em] text-gold">VIP Salon Pass</p>
+              <h3 class="font-serif text-2xl font-bold text-white leading-none mt-0.5">She_On Salon</h3>
+            </div>
+          </div>
+          <span class="text-xl">✨</span>
+        </div>
+
+        <div class="py-5 space-y-3 text-xs border-b border-dashed border-gold/30">
+          <div class="flex justify-between">
+            <span class="text-ivory/60">Studio:</span>
+            <span class="font-medium text-right">Jl. Kolonel Masturi KM.3 No.91</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-ivory/60">Tanggal:</span>
+            <span id="receipt-date" class="font-semibold text-gold">Belum dipilih</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-ivory/60">Jam Mulai:</span>
+            <span id="receipt-time" class="font-semibold text-gold">10:00 WIB</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-ivory/60">Estimasi Durasi:</span>
+            <span id="receipt-duration" class="font-semibold text-ivory">± 60 menit</span>
+          </div>
+        </div>
+
+        <div class="py-5">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs uppercase tracking-wider text-gold font-semibold">Treatment Dipilih</span>
+            <button type="button" onclick="clearSelection()" class="text-[11px] text-ivory/60 hover:text-white underline">
+              Reset
+            </button>
+          </div>
+
+          <div id="receipt-items" class="space-y-2 max-h-48 overflow-y-auto pr-1 text-xs">
+            <p class="text-ivory/50 italic">Belum ada layanan dipilih. Klik menu di daftar harga atau gunakan Hair Quiz.</p>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-gold/30 flex items-center justify-between">
+          <span class="text-xs uppercase tracking-wider text-ivory/70">Estimasi Total</span>
+          <span id="receipt-total" class="font-serif text-3xl font-bold text-gold">Rp 0</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Location & Footer -->
+  <footer id="lokasi" class="bg-espresso text-ivory pt-16 pb-12 px-4 sm:px-6 border-t border-gold/20">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-12 border-b border-white/10">
+      <div class="lg:col-span-5">
+        <div class="flex items-center gap-3.5 mb-4">
+          <div class="w-14 h-14 rounded-full overflow-hidden sheon-emblem flex items-center justify-center border-2 border-gold/60 shrink-0">
+            <img src="logo.png" alt="She_On Salon Logo" class="w-full h-full object-cover"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="hidden flex-col items-center justify-center text-white leading-none">
+              <span class="font-serif italic font-bold text-xs">She_On</span>
+              <span class="text-[6px] tracking-[0.2em] uppercase mt-0.5">SALON</span>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-serif text-3xl font-bold text-white">She_On Salon</h3>
+            <p class="font-serif italic text-base text-gold">Be more beautiful ever after ✨</p>
+          </div>
+        </div>
+
+        <div class="mt-6 space-y-3.5 text-sm text-ivory/85">
+          <p class="flex items-start gap-3">
+            <span class="text-gold">🏘</span>
+            <span>Jl. Kolonel Masturi, KM. 3 No. 91</span>
+          </p>
+          <p class="flex items-start gap-3">
+            <span class="text-gold">🕘</span>
+            <span>09.00 – 18.00 WIB <span class="text-rose-400 font-semibold">(Sabtu Tutup)</span></span>
+          </p>
+          <p class="flex items-start gap-3">
+            <span class="text-gold">📞</span>
+            <a href="https://wa.me/6281809471782" target="_blank" class="hover:text-gold underline">0818-0947-1782</a>
+          </p>
+        </div>
+
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="https://maps.google.com/?q=Jl.+Kolonel+Masturi+KM.3+No.91" target="_blank" rel="noopener"
+            class="px-5 py-2.5 rounded-full btn-luxury text-white text-xs font-semibold">
+            Buka Google Maps
+          </a>
+          <a href="https://www.tiktok.com/@sheonsalon" target="_blank" rel="noopener"
+            class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition">
+            TikTok @sheonsalon
+          </a>
+          <a href="https://tr.ee/4U_U5U488-" target="_blank" rel="noopener"
+            class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition">
+            Linktree
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div class="rounded-3xl overflow-hidden border border-gold/25 h-72 shadow-2xl">
+          <iframe
+            title="Lokasi She_On Salon"
+            width="100%"
+            height="100%"
+            style="border:0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Jl.%20Kolonel%20Masturi%20KM.3%20No.91&t=&z=15&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-ivory/50 gap-2">
+      <p>© 2026 She_On Salon. Be more beautiful ever after ✨</p>
+      <p>Jl. Kolonel Masturi KM.3 No.91 • 081809471782</p>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Luxury Treatment Bag Drawer -->
+  <div id="drawer-backdrop" onclick="toggleDrawer(false)" class="fixed inset-0 bg-espresso/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  <aside id="treatment-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-ivory text-espresso z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col justify-between border-l border-bronze/25">
+    <div class="p-6 border-b border-bronze/20 flex items-center justify-between bg-cream/60">
+      <div>
+        <span class="text-[10px] uppercase tracking-[0.25em] text-bronze font-bold">She_On Salon</span>
+        <h3 class="font-serif text-2xl font-bold text-espresso">Treatment Bag</h3>
+      </div>
+      <button onclick="toggleDrawer(false)" class="w-9 h-9 rounded-full bg-white border border-bronze/25 flex items-center justify-center text-sm font-bold hover:bg-espresso hover:text-white transition">
+        ✕
+      </button>
+    </div>
+
+    <div id="drawer-items" class="p-6 flex-1 overflow-y-auto space-y-3">
+      <!-- Rendered by JS -->
+    </div>
+
+    <div class="p-6 border-t border-bronze/20 bg-cream/80 space-y-4">
+      <div class="flex justify-between text-xs text-muted">
+        <span>Estimasi Total Durasi</span>
+        <span id="drawer-duration" class="font-semibold text-espresso">0 menit</span>
+      </div>
+      <div class="flex justify-between items-baseline">
+        <span class="text-xs uppercase tracking-wider font-bold text-espresso">Total Estimasi</span>
+        <span id="drawer-total" class="font-serif text-3xl font-bold text-bronze">Rp 0</span>
+      </div>
+      <a href="#reservasi" onclick="toggleDrawer(false)" class="block text-center w-full py-3.5 rounded-full btn-luxury text-white text-xs font-semibold uppercase tracking-wider">
+        Lanjut ke Reservasi Jadwal →
+      </a>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-espresso text-gold border border-gold/40 px-5 py-3 rounded-full text-xs font-semibold shadow-2xl opacity-0 pointer-events-none transition-all duration-300">
+    Layanan ditambahkan ke Treatment Bag ✨
+  </div>
+
+  <script>
+    const servicesData = [
+      { id: 1, name: 'Bonding', price: 175000, duration: 150, category: 'treatment', desc: 'Pelurusan rambut halus & rapi' },
+      { id: 2, name: 'Keratin', price: 175000, duration: 120, category: 'treatment', desc: 'Nutrisi protein agar rambut lembut berkilau' },
+      { id: 3, name: 'Laminating', price: 175000, duration: 90, category: 'treatment', desc: 'Lapisan pelindung kilau batang rambut' },
+      { id: 4, name: 'Creambath', price: 60000, duration: 60, category: 'treatment', desc: 'Perawatan krim nutrisi + pijat relaksasi' },
+      { id: 5, name: 'Hairmask', price: 50000, duration: 60, category: 'treatment', desc: 'Masker intensif untuk rambut kering' },
+
+      { id: 6, name: 'Cat Full', price: 175000, duration: 120, category: 'coloring', desc: 'Pewarnaan menyeluruh satu warna' },
+      { id: 7, name: 'Balayage', price: 175000, duration: 180, category: 'coloring', desc: 'Gradasi warna natural berdimensi' },
+      { id: 8, name: 'Highlight', price: 150000, duration: 150, category: 'coloring', desc: 'Aksen helai warna terang' },
+      { id: 9, name: 'Peek A Boo', price: 175000, duration: 150, category: 'coloring', desc: 'Warna tersembunyi di lapisan dalam' },
+      { id: 10, name: 'Cobure Fashion', price: 175000, duration: 150, category: 'coloring', desc: 'Teknik pewarnaan gaya modern' },
+      { id: 11, name: 'Colour Fashion', price: 350000, duration: 210, category: 'coloring', desc: 'Full fashion color & styling premium' },
+
+      { id: 12, name: 'Potong Rambut', price: 50000, duration: 45, category: 'styling', desc: 'Haircut sesuai bentuk wajah' },
+      { id: 13, name: 'Cuci Catok', price: 30000, duration: 45, category: 'styling', desc: 'Keramas segar + catok lurus/natural' },
+      { id: 14, name: 'Cuci Blow', price: 30000, duration: 45, category: 'styling', desc: 'Keramas + blow bervolume' },
+      { id: 15, name: 'Cuci Curly', price: 35000, duration: 60, category: 'styling', desc: 'Keramas + styling wave/curly' },
+
+      { id: 16, name: 'Facial', price: 65000, duration: 60, category: 'beauty', desc: 'Pembersihan & perawatan kulit wajah' },
+      { id: 17, name: 'Totok Wajah', price: 50000, duration: 45, category: 'beauty', desc: 'Akupresur wajah untuk relaksasi & aura segar' },
+      { id: 18, name: 'Eyelash', price: 75000, duration: 90, category: 'beauty', desc: 'Pemasangan bulu mata lentik natural' }
+    ];
+
+    const quizPresets = {
+      smooth: {
+        title: 'Paket Silky Keratin + Potong Rapi',
+        desc: 'Kombinasi terbaik untuk merapikan ujung rambut bercabang sekaligus mengembalikan kelembutan & kilau alami.',
+        ids: [2, 12]
+      },
+      color: {
+        title: 'Dimensional Balayage + Hairmask',
+        desc: 'Gradasi warna modern yang menyatu alami dengan rambut asli, dilengkapi masker nutrisi agar warna tetap lembap.',
+        ids: [7, 5]
+      },
+      refresh: {
+        title: 'Head-to-Toe Relaxation Ritual',
+        desc: 'Perpaduan Creambath aromaterapi dan Totok Wajah untuk melepas penat sekaligus menyegarkan tampilan.',
+        ids: [4, 17]
+      },
+      glowup: {
+        title: 'Special Occasion Glow Up',
+        desc: 'Tampil memukau untuk pesta atau acara penting dengan Cuci Curly bervolume dan Eyelash lentik natural.',
+        ids: [15, 18]
+      }
+    };
+
+    const timeSlots = ['09:00', '10:00', '11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00'];
+    let selectedIds = new Set();
+    let activeCategory = 'all';
+    let searchQuery = '';
+
+    const formatRupiah = (num) => 'Rp ' + num.toLocaleString('id-ID');
+    const formatDuration = (mins) => {
+      if (mins === 0) return '± 60 menit';
+      const h = Math.floor(mins / 60);
+      const m = mins % 60;
+      if (h === 0) return `${m} menit`;
+      return m === 0 ? `${h} jam` : `${h} jam ${m} menit`;
+    };
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 2400);
+    }
+
+    function toggleDrawer(open) {
+      const drawer = document.getElementById('treatment-drawer');
+      const backdrop = document.getElementById('drawer-backdrop');
+      if (open) {
+        backdrop.classList.remove('hidden');
+        drawer.classList.remove('translate-x-full');
+      } else {
+        backdrop.classList.add('hidden');
+        drawer.classList.add('translate-x-full');
+      }
+    }
+
+    // Live Salon Status (09:00 - 18:00, Saturday Closed)
+    function updateSalonStatus() {
+      const now = new Date();
+      const day = now.getDay();
+      const hour = now.getHours();
+      const dot = document.getElementById('status-dot');
+      const text = document.getElementById('status-text');
+
+      if (day === 6) {
+        dot.className = 'w-2 h-2 rounded-full bg-rose-500';
+        text.textContent = 'Sabtu Tutup';
+      } else if (hour >= 9 && hour < 18) {
+        dot.className = 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse';
+        text.textContent = 'Buka • Tutup 18.00';
+      } else {
+        dot.className = 'w-2 h-2 rounded-full bg-amber-500';
+        text.textContent = 'Tutup • Buka 09.00';
+      }
+    }
+
+    // Hair & Beauty Quiz
+    function selectGoal(key) {
+      document.querySelectorAll('.goal-btn').forEach(btn => {
+        if (btn.dataset.goal === key) {
+          btn.classList.add('border-bronze', 'bg-bronze/10', 'ring-1', 'ring-bronze');
+        } else {
+          btn.classList.remove('border-bronze', 'bg-bronze/10', 'ring-1', 'ring-bronze');
+        }
+      });
+
+      const preset = quizPresets[key];
+      const items = servicesData.filter(s => preset.ids.includes(s.id));
+      const total = items.reduce((a, b) => a + b.price, 0);
+      const mins = items.reduce((a, b) => a + b.duration, 0);
+
+      document.getElementById('quiz-result').classList.remove('hidden');
+      document.getElementById('quiz-title').textContent = preset.title;
+      document.getElementById('quiz-desc').textContent = preset.desc;
+      document.getElementById('quiz-price').textContent = `Estimasi: ${formatRupiah(total)}`;
+      document.getElementById('quiz-duration').textContent = `⏱ Estimasi Durasi: ± ${formatDuration(mins)}`;
+
+      document.getElementById('quiz-apply-btn').onclick = () => {
+        preset.ids.forEach(id => selectedIds.add(id));
+        renderMenu();
+        syncState();
+        showToast('Paket rekomendasi ditambahkan ✨');
+        document.getElementById('reservasi').scrollIntoView({ behavior: 'smooth' });
+      };
+    }
+
+    // Render Price List Menu
+    function renderMenu() {
+      const container = document.getElementById('services-list');
+      const filtered = servicesData.filter(item => {
+        const matchCat = activeCategory === 'all' || item.category === activeCategory;
+        const matchQuery = item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                           item.desc.toLowerCase().includes(searchQuery.toLowerCase());
+        return matchCat && matchQuery;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<p class="col-span-2 text-center text-sm text-muted py-8">Layanan tidak ditemukan.</p>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const isSelected = selectedIds.has(item.id);
+        return `
+          <div onclick="toggleService(${item.id})"
+            class="group cursor-pointer py-3.5 px-3.5 rounded-2xl border-b border-bronze/15 flex items-center justify-between gap-3 transition ${
+              isSelected ? 'bg-bronze/10 border-bronze/40' : 'hover:bg-ivory'
+            }">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <h3 class="font-semibold text-espresso text-sm sm:text-base group-hover:text-bronze transition">${item.name}</h3>
+                <span class="text-[10px] text-muted bg-cream px-2 py-0.5 rounded-full">±${item.duration}m</span>
+              </div>
+              <p class="text-xs text-muted truncate mt-0.5">${item.desc}</p>
+            </div>
+
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="font-serif text-lg sm:text-xl font-bold text-espresso">${formatRupiah(item.price)}</span>
+              <span class="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold transition ${
+                isSelected ? 'bg-espresso text-gold' : 'border border-bronze/40 text-bronze group-hover:bg-bronze group-hover:text-white'
+              }">
+                ${isSelected ? '✓' : '+'}
+              </span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleService(id) {
+      if (selectedIds.has(id)) {
+        selectedIds.delete(id);
+      } else {
+        selectedIds.add(id);
+        const item = servicesData.find(s => s.id === id);
+        showToast(`${item.name} ditambahkan ✨`);
+      }
+      renderMenu();
+      syncState();
+    }
+
+    function addAndNotify(id) {
+      selectedIds.add(id);
+      renderMenu();
+      syncState();
+      toggleDrawer(true);
+    }
+
+    function clearSelection() {
+      selectedIds.clear();
+      renderMenu();
+      syncState();
+    }
+
+    function syncState() {
+      const chosen = servicesData.filter(s => selectedIds.has(s.id));
+      const total = chosen.reduce((sum, s) => sum + s.price, 0);
+      const totalMins = chosen.reduce((sum, s) => sum + s.duration, 0);
+
+      // Nav badge
+      const badge = document.getElementById('nav-bag-count');
+      if (chosen.length > 0) {
+        badge.textContent = chosen.length;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+
+      // Smart time advice if duration >= 150 mins
+      const advice = document.getElementById('time-advice');
+      if (totalMins >= 150) {
+        advice.textContent = `Durasi ±${formatDuration(totalMins)} (Disarankan datang ≤ 15.00)`;
+      } else {
+        advice.textContent = '';
+      }
+
+      // Update Ticket Receipt
+      document.getElementById('receipt-total').textContent = formatRupiah(total);
+      document.getElementById('receipt-duration').textContent = `± ${formatDuration(totalMins)}`;
+
+      const receiptItems = document.getElementById('receipt-items');
+      const drawerItems = document.getElementById('drawer-items');
+
+      if (chosen.length === 0) {
+        receiptItems.innerHTML = `<p class="text-ivory/50 italic">Belum ada layanan dipilih. Klik menu di daftar harga atau gunakan Hair Quiz.</p>`;
+        drawerItems.innerHTML = `<div class="text-center py-16 text-muted text-sm">Treatment Bag masih kosong.<br/>Pilih layanan dari menu untuk menghitung estimasi.</div>`;
+      } else {
+        receiptItems.innerHTML = chosen.map(item => `
+          <div class="flex items-center justify-between bg-white/5 px-3 py-2 rounded-xl">
+            <span>${item.name} <span class="text-ivory/50 text-[10px]">(${item.duration}m)</span></span>
+            <span class="font-semibold text-gold">${formatRupiah(item.price)}</span>
+          </div>
+        `).join('');
+
+        drawerItems.innerHTML = chosen.map(item => `
+          <div class="flex items-center justify-between p-3.5 rounded-2xl bg-white border border-bronze/20">
+            <div>
+              <p class="font-semibold text-sm text-espresso">${item.name}</p>
+              <p class="text-xs text-muted">${formatRupiah(item.price)} • ±${item.duration} menit</p>
+            </div>
+            <button onclick="toggleService(${item.id})" class="text-xs text-rose-700 hover:underline font-semibold">Hapus</button>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('drawer-total').textContent = formatRupiah(total);
+      document.getElementById('drawer-duration').textContent = formatDuration(totalMins);
+    }
+
+    // Time Slots
+    function renderTimeSlots() {
+      const container = document.getElementById('time-slots');
+      const hiddenInput = document.getElementById('booking-time');
+      container.innerHTML = timeSlots.map(slot => {
+        const active = hiddenInput.value === slot;
+        return `
+          <button type="button" onclick="selectTimeSlot('${slot}')"
+            class="py-2 rounded-xl text-xs font-semibold border transition ${
+              active
+                ? 'bg-espresso text-gold border-espresso shadow-sm'
+                : 'bg-ivory text-espresso border-bronze/25 hover:border-bronze'
+            }">
+            ${slot}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectTimeSlot(slot) {
+      document.getElementById('booking-time').value = slot;
+      document.getElementById('receipt-time').textContent = slot + ' WIB';
+      renderTimeSlots();
+    }
+
+    // Category Filter
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.className = 'tab-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/85 text-espresso border border-bronze/25 hover:border-bronze transition';
+        });
+        btn.className = 'tab-btn px-4 py-2 rounded-full text-xs font-semibold bg-espresso text-gold transition';
+        activeCategory = btn.dataset.cat;
+        renderMenu();
+      });
+    });
+
+    document.getElementById('service-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderMenu();
+    });
+
+    // Saturday Closed Validation
+    const dateInput = document.getElementById('booking-date');
+    const satWarning = document.getElementById('saturday-warning');
+    dateInput.setAttribute('min', new Date().toISOString().split('T')[0]);
+
+    dateInput.addEventListener('change', () => {
+      if (!dateInput.value) return;
+      const d = new Date(dateInput.value + 'T00:00:00');
+      if (d.getDay() === 6) {
+        satWarning.classList.remove('hidden');
+        dateInput.value = '';
+        document.getElementById('receipt-date').textContent = 'Belum dipilih';
+      } else {
+        satWarning.classList.add('hidden');
+        const formatted = d.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'short', year: 'numeric' });
+        document.getElementById('receipt-date').textContent = formatted;
+      }
+    });
+
+    // Submit WhatsApp Booking
+    document.getElementById('booking-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value.trim();
+      const phone = document.getElementById('cust-phone').value.trim();
+      const date = document.getElementById('receipt-date').textContent;
+      const time = document.getElementById('booking-time').value;
+      const notes = document.getElementById('booking-notes').value.trim();
+
+      const chosen = servicesData.filter(s => selectedIds.has(s.id));
+      const total = chosen.reduce((sum, s) => sum + s.price, 0);
+      const totalMins = chosen.reduce((sum, s) => sum + s.duration, 0);
+
+      const serviceLines = chosen.length > 0
+        ? chosen.map(s => `  - ${s.name} (${formatRupiah(s.price)})`).join('\n') +
+          `\n  *Estimasi Total:* ${formatRupiah(total)} (±${formatDuration(totalMins)})`
+        : '  - Konsultasi di salon';
+
+      const msg = [
+        `Halo *She_On Salon* ✨, saya ingin melakukan reservasi:`,
+        ``,
+        `• *Nama:* ${name}`,
+        `• *No. WA:* ${phone}`,
+        `• *Jadwal:* ${date}, pukul ${time} WIB`,
+        `• *Layanan:*`,
+        serviceLines,
+        notes ? `• *Catatan:* ${notes}` : null,
+        ``,
+        `Mohon konfirmasi ketersediaan slotnya. Terima kasih!`
+      ].filter(Boolean).join('\n');
+
+      window.open(`https://wa.me/6281809471782?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+
+    // Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Init
+    updateSalonStatus();
+    renderMenu();
+    renderTimeSlots();
+    syncState();
+  </script>
+</body>
+</html>
