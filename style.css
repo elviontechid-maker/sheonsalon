@@ -1,0 +1,185 @@
+/* =========================================================
+   She_On Salon — Quiet Luxury Editorial Stylesheet
+   ========================================================= */
+
+:root {
+  --ivory: #FAF6F0;
+  --cream: #F3ECE1;
+  --sand: #E8DEC8;
+  --espresso: #1D1612;
+  --cocoa: #2C221C;
+  --bronze: #9C6834;
+  --copper: #7D4E22;
+  --gold: #D6AC6E;
+  --muted: #6E6157;
+}
+
+/* Subtle Architectural Warm Gradient Background */
+.marble-bg {
+  background-color: var(--ivory);
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(214, 172, 110, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(232, 222, 200, 0.7) 0%, transparent 55%);
+}
+
+/* Arch Mirror Frame */
+.arch-window {
+  border-radius: 240px 240px 12px 12px;
+}
+
+/* Subtle Mirror Light Sweep Animation */
+.arch-shimmer {
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(214, 172, 110, 0.08) 48%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(214, 172, 110, 0.08) 52%,
+    transparent 70%
+  );
+  background-size: 250% 250%;
+  animation: mirrorSweep 9s ease-in-out infinite;
+}
+
+@keyframes mirrorSweep {
+  0% { background-position: 120% 0%; }
+  50% { background-position: -40% 100%; }
+  100% { background-position: 120% 0%; }
+}
+
+/* Brand Emblem Fallback */
+.sheon-emblem {
+  background: radial-gradient(circle at 28% 72%, #E7C2A8 0%, #9A6332 48%, #5E3411 100%);
+}
+
+/* Typographic Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+
+/* Desktop Navigation Underline Reveal */
+.nav-link {
+  position: relative;
+  padding-bottom: 3px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 1px;
+  background-color: var(--bronze);
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Hero Staggered Entrance */
+.hero-stagger {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-stagger.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scroll Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Lightbox Modal Entrance */
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Magnetic Button Smooth Return */
+.magnetic-btn {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease;
+}
+
+/* Custom Cursor Hover States */
+#custom-cursor.cursor-expanded {
+  width: 64px;
+  height: 64px;
+  background-color: rgba(156, 104, 52, 0.14);
+  border-color: var(--bronze);
+  backdrop-filter: blur(2px);
+}
+
+#custom-cursor.cursor-expanded #cursor-label {
+  opacity: 1;
+}
+
+/* Hide Horizontal Scrollbar on Mobile Filter Pills */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Refined Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5A882;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .arch-shimmer {
+    animation: none;
+  }
+  .reveal,
+  .hero-stagger {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
