@@ -7,28 +7,36 @@ const SALON_WA_NUMBER = '6281809471782';
 const BOOKING_COOLDOWN_MS = 15000;
 
 const servicesData = Object.freeze([
-  { id: 19, name: 'Smoothing', price: 175000, duration: 150, category: 'treatment', desc: 'Pelurusan rambut lurus natural, jatuh lembut & tidak kaku' },
-  { id: 1, name: 'Bonding', price: 175000, duration: 150, category: 'treatment', desc: 'Pelurusan rambut halus & rapi' },
-  { id: 2, name: 'Keratin', price: 175000, duration: 120, category: 'treatment', desc: 'Nutrisi protein agar rambut lembut berkilau' },
-  { id: 3, name: 'Laminating', price: 175000, duration: 90, category: 'treatment', desc: 'Lapisan pelindung kilau batang rambut' },
+  // Hair Treatment
+  { id: 19, name: 'Smoothing', price: 195000, duration: 150, category: 'treatment', desc: 'Pelurusan rambut lurus natural, jatuh lembut & tidak kaku' },
+  { id: 1, name: 'Bonding', price: 195000, duration: 150, category: 'treatment', desc: 'Pelurusan rambut halus & rapi' },
+  { id: 2, name: 'Keratin', price: 195000, duration: 120, category: 'treatment', desc: 'Nutrisi protein agar rambut lembut berkilau' },
+  { id: 3, name: 'Laminating', price: 195000, duration: 90, category: 'treatment', desc: 'Lapisan pelindung kilau batang rambut' },
   { id: 4, name: 'Creambath', price: 60000, duration: 60, category: 'treatment', desc: 'Perawatan krim nutrisi & pijat relaksasi' },
   { id: 5, name: 'Hairmask', price: 50000, duration: 60, category: 'treatment', desc: 'Masker intensif untuk rambut kering' },
 
-  { id: 6, name: 'Cat Full', price: 175000, duration: 120, category: 'coloring', desc: 'Pewarnaan menyeluruh satu warna' },
-  { id: 7, name: 'Balayage', price: 175000, duration: 180, category: 'coloring', desc: 'Gradasi warna natural berdimensi' },
+  // Hair Coloring
+  { id: 6, name: 'Cat Full', price: 195000, duration: 120, category: 'coloring', desc: 'Pewarnaan menyeluruh satu warna' },
+  { id: 7, name: 'Balayage', price: 195000, duration: 180, category: 'coloring', desc: 'Gradasi warna natural berdimensi' },
+  { id: 10, name: 'Ombre Colour', price: 195000, duration: 180, category: 'coloring', desc: 'Transisi gradasi warna terang di ujung rambut' },
+  { id: 9, name: 'Peek A Boo', price: 195000, duration: 150, category: 'coloring', desc: 'Warna tersembunyi di lapisan dalam' },
   { id: 8, name: 'Highlight', price: 150000, duration: 150, category: 'coloring', desc: 'Aksen helai warna terang' },
-  { id: 9, name: 'Peek A Boo', price: 175000, duration: 150, category: 'coloring', desc: 'Warna tersembunyi di lapisan dalam' },
-  { id: 10, name: 'Cobure Fashion', price: 175000, duration: 150, category: 'coloring', desc: 'Teknik pewarnaan gaya modern' },
   { id: 11, name: 'Colour Fashion', price: 350000, duration: 210, category: 'coloring', desc: 'Full fashion color & styling premium' },
 
+  // Cut, Styling & Extension
   { id: 12, name: 'Potong Rambut', price: 50000, duration: 45, category: 'styling', desc: 'Haircut sesuai bentuk wajah' },
   { id: 13, name: 'Cuci Catok', price: 30000, duration: 45, category: 'styling', desc: 'Keramas segar & catok lurus natural' },
   { id: 14, name: 'Cuci Blow', price: 30000, duration: 45, category: 'styling', desc: 'Keramas & blow bervolume' },
   { id: 15, name: 'Cuci Curly', price: 35000, duration: 60, category: 'styling', desc: 'Keramas & styling wave/curly' },
+  { id: 21, name: 'Hair Do', price: 75000, duration: 60, category: 'styling', desc: 'Sanggul modern & penataan rambut acara spesial' },
+  { id: 23, name: 'Service / Pasang / Lepas Hair Extension (Per 50 Helai)', price: 100000, duration: 90, category: 'styling', desc: 'Pemasangan, perawatan, atau pelepasan hair extension per 50 helai' },
 
+  // Face, Make Up & Nail
   { id: 16, name: 'Facial', price: 65000, duration: 60, category: 'beauty', desc: 'Pembersihan & perawatan kulit wajah' },
   { id: 17, name: 'Totok Wajah', price: 50000, duration: 45, category: 'beauty', desc: 'Akupresur wajah untuk relaksasi & aura segar' },
-  { id: 18, name: 'Eyelash', price: 75000, duration: 90, category: 'beauty', desc: 'Pemasangan bulu mata lentik natural' }
+  { id: 18, name: 'Eyelash', price: 75000, duration: 90, category: 'beauty', desc: 'Pemasangan bulu mata lentik natural' },
+  { id: 20, name: 'Make Up', price: 100000, duration: 90, category: 'beauty', desc: 'Rias wajah flawless untuk wisuda, pesta, dan acara spesial' },
+  { id: 22, name: 'Nail Art', price: 75000, duration: 75, category: 'beauty', desc: 'Perawatan & hiasan kuku cantik modern' }
 ]);
 
 const lookbookData = Object.freeze([
@@ -71,9 +79,9 @@ const quizPresets = Object.freeze({
     ids: [4, 17]
   },
   glowup: {
-    title: 'Cuci Curly & Eyelash Natural',
-    desc: 'Penataan rambut wave bervolume dengan pemasangan eyelash lentik natural untuk acara spesial.',
-    ids: [15, 18]
+    title: 'Make Up, Hair Do & Eyelash',
+    desc: 'Paket lengkap rias wajah, penataan rambut, dan pemasangan eyelash lentik natural untuk acara spesial.',
+    ids: [20, 21, 18]
   }
 });
 
