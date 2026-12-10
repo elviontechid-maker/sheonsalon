@@ -36,7 +36,8 @@ const servicesData = Object.freeze([
   { id: 17, name: 'Totok Wajah', price: 50000, duration: 45, category: 'beauty', desc: 'Akupresur wajah untuk relaksasi & aura segar' },
   { id: 18, name: 'Eyelash', price: 75000, duration: 90, category: 'beauty', desc: 'Pemasangan bulu mata lentik natural' },
   { id: 20, name: 'Make Up', price: 100000, duration: 90, category: 'beauty', desc: 'Rias wajah flawless untuk wisuda, pesta, dan acara spesial' },
-  { id: 22, name: 'Nail Art', price: 75000, duration: 75, category: 'beauty', desc: 'Perawatan & hiasan kuku cantik modern' }
+  { id: 22, name: 'Nail Art', price: 75000, duration: 75, category: 'beauty', desc: 'Perawatan & hiasan kuku cantik modern' },
+  { id: 24, name: 'Behel Gigi (Atas & Bawah)', price: 1000000, duration: 90, category: 'beauty', desc: 'Gigi atas Rp 500.000, gigi bawah Rp 500.000 (paket atas & bawah Rp 1.000.000)' }
 ]);
 
 const lookbookData = Object.freeze([
@@ -59,6 +60,16 @@ const lookbookData = Object.freeze([
     quote: '“Warnanya keluar merata dan rambut tetap terasa halus berkilau setelah selesai perawatan.”',
     client: 'Klien She_On Salon — Bandung',
     serviceIds: [6, 5]
+  },
+  {
+    id: 103,
+    image: 'assets/Behel.jpg',
+    category: 'beauty',
+    categoryLabel: 'Behel Gigi Atas & Bawah',
+    title: 'Hasil Pemasangan Behel Gigi',
+    quote: '“Pemasangan rapi, nyaman dipakai, dan pengerjaan teliti sesuai struktur gigi.”',
+    client: 'Klien She_On Salon — Cimahi',
+    serviceIds: [24]
   }
 ]);
 
@@ -428,7 +439,7 @@ function clearSelection() {
   syncState();
 }
 
-/* ---------- Client Lookbook & Testimonials (assets/Testi1.jpg & assets/Testi2.jpg) ---------- */
+/* ---------- Client Lookbook & Testimonials (assets/Testi1.jpg, assets/Testi2.jpg & assets/Behel.jpg) ---------- */
 function renderLookbook() {
   const grid = document.getElementById('lookbook-grid');
   grid.replaceChildren();
